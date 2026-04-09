@@ -1,0 +1,2 @@
+"""automessage package."""
+
